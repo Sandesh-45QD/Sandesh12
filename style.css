@@ -1,0 +1,59 @@
+/* Shared stylesheet for all group pages */
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f8;
+    margin: 0;
+    color: #222;
+}
+.site-header {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+.page-content {
+    padding: 24px 12px;
+}
+.section-heading {
+    color: #1565c0;
+    border-bottom: 2px solid #1565c0;
+    padding-bottom: 8px;
+}
+.member-card {
+    border-radius: 8px;
+    overflow: hidden;
+}
+.member-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #ddd;
+}
+.profile-card {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 16px;
+    border-radius: 8px;
+}
+.profile-picture {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #1565c0;
+}
+.small-note {
+    color: #666;
+    font-size: 0.9em;
+}
+.site-footer {
+    text-align: center;
+    padding: 18px;
+    background: #333;
+    color: white;
+    margin-top: 24px;
+}
+@media (max-width: 600px) {
+    .profile-card { margin: 12px 4px; padding: 8px; }
+    .member-image { height: 220px; }
+}

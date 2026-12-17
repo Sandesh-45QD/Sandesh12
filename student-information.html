@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Information System</title>
+
+    <link rel="stylesheet"
+    href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header w3-container">
+        <h1>Student Information System</h1>
+        <p>Manage Student Information</p>
+    </header>
+
+    <main class="w3-content page-content">
+
+        <section class="w3-card w3-white w3-padding w3-margin-bottom">
+
+            <h2 class="section-heading">Register Student</h2>
+
+            <form id="studentForm">
+
+                <label for="studentName">Student Name:</label>
+                <input class="w3-input w3-border w3-margin-bottom"
+                       type="text" id="studentName" required>
+
+                <label for="studentId">Student ID:</label>
+                <input class="w3-input w3-border w3-margin-bottom"
+                       type="text" id="studentId" required>
+
+                <label for="course">Select Course:</label>
+                <select class="w3-select w3-border w3-margin-bottom"
+                        id="course" required>
+                    <option value="">Select your course</option>
+                    <option value="web">Web Development</option>
+                    <option value="data">Data Science</option>
+                    <option value="ai">Artificial Intelligence</option>
+                </select>
+
+                <label for="contact">Contact Number:</label>
+                <input class="w3-input w3-border w3-margin-bottom"
+                       type="tel" id="contact" required>
+
+                <label for="email">Email:</label>
+                <input class="w3-input w3-border w3-margin-bottom"
+                       type="email" id="email" required>
+
+                <button type="submit" id="submitButton"
+                        class="w3-button w3-blue w3-margin-top">
+                    Register Student
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="w3-card w3-white w3-padding">
+
+            <h2 class="section-heading">Student Records</h2>
+
+            <label for="searchInput">Search Students:</label>
+            <input class="w3-input w3-border w3-margin-bottom"
+                   type="text" id="searchInput"
+                   placeholder="Search by name, ID or course">
+
+            <button type="button" id="saveButton"
+                    class="w3-button w3-green w3-margin-bottom">
+                Save Records
+            </button>
+
+            <button type="button" id="restoreButton"
+                    class="w3-button w3-dark-grey w3-margin-bottom">
+                Restore Records
+            </button>
+
+            <p id="message"></p>
+
+            <div class="w3-responsive">
+
+                <table class="w3-table-all">
+
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Student ID</th>
+                            <th>Course</th>
+                            <th>Contact</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        Student Information System - 2026
+    </footer>
+
+    <script src="StudentInformation.js"></script>
+
+</body>
+</html>
